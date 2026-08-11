@@ -1,11 +1,13 @@
 <div align="center">
 
-  <!-- Imagen grande de Hello Kitty -->
-  <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/assets/hello-kitty.gif" width="200px" alt="Hello Kitty Wave"/>
+  <!-- Imagen de cabecera de Hello Kitty (pequeña y centrada) -->
+  <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/assets/hello-kitty.gif" width="80px" alt="Hello Kitty Wave"/>
 
-  # 🎀 𝐇𝐨𝐥𝐚! 𝐒𝐨𝐲 Berenice ✨
+  # ✨ 𝐇𝐨𝐥𝐚! 𝐒𝐨𝐲 Berenice Velásquez ✨
 
-  *¡Bienvenido a mi repositorio de Hello Kitty! Aquí programamos con estilo.*
+  ✨ `berenicevelasque-cmyk` • 💻 `Estudiante` • 💖 `Creativa` ✨
+
+  *¡Bienvenidos a mi rinconcito digital! Aquí guardo mis proyectos, ideas y aprendizajes.*
 
   <br>
 
@@ -15,12 +17,12 @@
   <br>
 </div>
 
-## 🌸 Sobre Mí y Hello Kitty
-> Me encanta Hello Kitty porque es súper *cute* y siempre está feliz 😊. Igual que ella, me gusta aprender cosas nuevas y compartir con mis amigos. ¡Espero que te guste mi repositorio!
+## 🎀 Sobre Mí...
+> Soy una apasionada de la tecnología y el diseño 🎨. Me encanta aprender cosas nuevas todos los días 📚 y compartir lo que sé. Creo que el código también puede ser bonito y tener estilo.
 
-*   💖 **Mi personaje favorito:** Hello Kitty (¡obvio!)
-*   🌷 **Lo que más me gusta:** Su lazo rojo y que no tiene boca (¡así que siempre escucha!)
-*   ✨ **Meta:** ¡Crear algo increíble con código! 💪
+| 🩰 Mis Intereses | 🌱 Actualmente | ✨ Meta |
+| :--- | :--- | :--- |
+| • Desarrollo Web 💻<br>• Diseño UI/UX 🎨<br>• Aprender Inglés 🇬🇧 | • Estudiando en **Valle Grande** 🎓<br>• Explorando GitHub 🐱 | • ¡Crear algo increíble! 💪 |
 
 <br>
 
@@ -31,16 +33,32 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
 </p>
+
+<!-- Lista con iconos decorativos pequeños -->
+### 🌱 Algunas cositas sobre mí...
+*   👯‍♀️ Busco colaborar en proyectos creativos.
+*   💬 Pregúntame sobre cualquier cosa, ¡me encanta charlar!
+*   ⚡ Fun fact: Me encanta usar paletas de colores pastel en mis diseños.
 
 <br>
 
-<!-- Footer decorativo -->
+<!-- Footer decorativo con icono pequeño de Hello Kitty -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/sparkling_heart.png" alt="heart" width="40" height="40" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Ribbon.png" alt="ribbon" width="30" height="30" />
+  
+  <br>
+  
+  Made with 💖 by Berenice
+  
+  <br>
+  
+  <!-- Icono muy pequeño de Hello Kitty al final -->
+  <img src="https://api.iconify.design/logos:hello-kitty.svg?height=24" alt="Hello Kitty Icon" style="vertical-align: middle; margin-top: 10px;"/>
 
-  Made with 💖 by Berenice (and Hello Kitty!)
-
-  <!-- Barra de progreso decorativa o medidor de "cutedad" -->
+  <br>
+  
+  <!-- Barra de progreso decorativa -->
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="separador" width="80%">
 </div>
