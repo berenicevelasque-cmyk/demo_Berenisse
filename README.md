@@ -44,21 +44,18 @@
 
 <br>
 
-<!-- Footer decorativo con icono pequeño de Hello Kitty -->
+<!-- Footer decorativo -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Ribbon.png" alt="ribbon" width="30" height="30" />
-  
-  <br>
   
   Made with 💖 by Berenice
   
-  <br>
+  <br><br>
   
-  <!-- Icono muy pequeño de Hello Kitty al final -->
-  <img src="https://api.iconify.design/logos:hello-kitty.svg?height=24" alt="Hello Kitty Icon" style="vertical-align: middle; margin-top: 10px;"/>
+  <!-- Hello Kitty pequeña y garantizada -->
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdW93cncxcnNpd2dvd2tnaDlhZ3lybHE2aTR2OHQ2ejNseHMwbXZyZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/v9yWc4n3jN8U8/giphy.gif" width="60px" alt="Hello Kitty"/>
 
-  <br>
+  <br><br>
   
-  <!-- Barra de progreso decorativa -->
+  <!-- Barra decorativa -->
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="separador" width="80%">
 </div>
